@@ -1,0 +1,16 @@
+[project]
+name = "rl-guided-fusionmamba"
+version = "0.1.0"
+description = "RL-Guided Adaptive Fusion for FusionMamba"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.65.0",
+    "tensorboard>=2.13.0",
+    "pillow>=10.0.0",
+    "scikit-image>=0.21.0",
+]

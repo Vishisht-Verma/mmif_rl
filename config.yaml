@@ -1,0 +1,54 @@
+# RL-Guided FusionMamba Configuration
+
+# Training
+training:
+  learning_rate_model: 0.0001
+  learning_rate_policy: 0.001
+  batch_size: 2
+  num_epochs: 100
+  save_freq: 10
+  print_freq: 100
+
+# RL
+rl:
+  discount_factor: 0.99
+  gae_lambda: 0.95
+  ppo_clip_ratio: 0.2
+  entropy_coeff: 0.01
+  ppo_epochs: 3
+  ppo_batch_size: 32
+  ppo_update_freq: 10
+  buffer_size: 2048
+
+# Loss weights
+loss_weights:
+  lambda_supervised: 1.0
+  lambda_rl: 0.5
+  lambda_intensity: 20
+  lambda_texture: 10
+  lambda_ssim: 10
+
+# Model architecture
+model:
+  in_channels: 1
+  out_channels: 1
+  base_channels: 96
+  num_layers: 4
+
+# Policy network
+policy:
+  state_dimension: 15
+  action_dimension: 1
+  hidden_dimension: 64
+
+# Reward design
+reward:
+  reward_fusion_weight: 0.3
+  reward_task_weight: 0.7
+
+# Paths
+paths:
+  data_dir: "./data"
+  checkpoint_dir: "./checkpoints"
+  log_dir: "./logs"
+
