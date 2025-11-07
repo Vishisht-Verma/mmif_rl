@@ -9,3 +9,11 @@ wheels/
 # Virtual environments
 .venv
 .bash_history
+.lightning_studio
+.cursor
+.cursor-server
+.idea/
+.vscode-server
+.windsurf-server
+.vscode
+
