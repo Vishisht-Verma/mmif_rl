@@ -180,24 +180,23 @@ The codebase supports:
 - Multi-task RL optimization
 - Meta-learning for cross-domain adaptation
 - Expert-in-the-loop training
-
+<!--
 ## Citation
 
 If you use this code, please cite:
-<!-- 
 ```bibtex
 @article{fusionmamba2024,
   title={RL-Guided Adaptive Fusion for FusionMamba},
   author=Utkrisht Verma,
-  <!-- journal={Your Journal}, -->
+  journal={Your Journal},
   year={2025}
 }
-``` -->
+``` 
 
 ## License
 
 [Add your license here]
-
+-->
 ## Acknowledgments
 
 - FusionMamba architecture
